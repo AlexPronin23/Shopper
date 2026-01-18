@@ -1,0 +1,179 @@
+@use '../../styles/vars.scss' as clr;
+@use '../../styles/vars.scss' as fntw;
+.header{
+    padding: 63px 50px 0 40px;
+
+    &_wrapper{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-bottom: 70px;
+        
+    }
+
+    &_top-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 23px;
+    }
+
+    &_search-wrapper{
+
+        position: relative;
+       
+        padding: 12px 32px;
+
+        border-radius: 10px;
+
+        // border: 1px black solid;
+
+        box-shadow: 0px 15px 50px 0px rgba(46,131,157,7%);
+
+        // width: 3px;
+      
+    }
+    
+    &_search-wrapper::after{
+        content: '';
+
+        position: absolute;
+        
+
+        background-image: url('../../assets/Header/search-Filled.svg');
+
+        background-repeat: no-repeat;
+        background-position: center;
+        
+        background-color: clr.$main-color;
+
+        border-radius: 5px ;
+
+        width: 30px;
+        height: 30px;
+
+        left: 215px;
+        top: 5px;
+
+        // transform: translateY(-0%)
+
+    }
+
+    &_search-wrapper:active{
+        outline: 1px black solid;
+    }
+
+    &_search{
+        border: none;
+        outline: none;
+        // width: 100%;
+    }
+
+
+
+
+    &_button-add{
+
+        position: relative;
+
+        // margin-right: 23px;
+
+        padding: 19px 42px;
+
+        border: 1px clr.$main-color solid  ;
+
+        border-radius: 30px;
+
+        color: clr.$black;
+        font-weight: fntw.$medium;
+
+        // text-align: center;
+
+    }
+
+    &_button-add::before{
+
+        content: '';
+
+        position: absolute;
+
+        background-image: url('../../assets/Header/Shopping-bag.svg');
+
+        width: 24px;
+        height: 24px;
+
+        left: 15px;
+        top: 16px;
+
+    }
+
+    &_button-reg{
+
+        position: relative;
+        
+        padding: 18px 36px;
+
+        background-color: clr.$main-color;
+        border-radius: 30px ;
+
+        color: clr.$white;
+        font-weight: fntw.$medium;
+
+    }
+
+    &_button-reg::before{
+
+        content: '';
+        position: absolute;
+
+        background-image: url('../../assets/Header/Profile.svg');
+
+        width: 24px;
+        height: 24px;
+
+        left: 8px;
+        top: 15px;
+
+    }
+
+    &_nav{
+      padding: 28px 29px;
+        margin: 0 -50px; // Компенсируем padding родителя
+        width: calc(100% + 100px); // Растягиваем на всю ширину
+        background-color: clr.$main-color;
+    }
+
+    &_nav-items{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &_nav-item{
+        margin-right: 70px;
+    }
+
+    &_nav-item:last-of-type{
+        margin-right: 0px;
+    }
+
+    &_nav-link {
+
+        color: clr.$white;
+
+        font-size: 20px;
+        font-weight: fntw.$semibold;
+
+    }
+}
+
+// .header имеет padding: 63px 40px → создает отступы 40px слева и справа
+
+// Навигация внутри .header → наследует эти отступы
+
+// Проблема: зеленый фон обрезается этими 40px отступами
+
+// Решение:
+
+// margin: 0 -40px ← "выталкиваем" навигацию за пределы отступов родителя
+
+// width: calc(100% + 80px) ← компенсируем расширение (40px слева + 40px справа = 80px)

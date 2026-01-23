@@ -1,0 +1,142 @@
+@use '../../../styles/vars.scss' as clr;
+@use '../../../styles/vars.scss' as fntw;
+.hero{
+    padding: 126px 100px 66px;
+
+   
+    // Wrapper
+
+    &_wrapper{
+        display: flex;
+        align-items: center;
+        // justify-content: space-around;
+        justify-content: space-between;
+    }
+
+
+    &_title{
+
+     color: clr.$black;
+
+     font-size: 64px;
+     font-weight: fntw.$semibold;
+
+     margin-bottom: 30px;
+}
+
+    &_descr{
+        
+       color: clr.$black;
+       
+       font-size: fntw.$main-size;
+       font-weight: fntw.$medium;
+
+       margin-bottom: 52px;
+
+    }
+
+    &_btn{
+
+        color: clr.$white;
+        background-color: clr.$main-color;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$semibold;
+
+        padding: 22px 82px;
+        border-radius: 10px;
+
+        margin-bottom: 112px;
+
+        transition: opacity .3s ease-in-out;
+
+        &:hover{
+            opacity: .5;
+        }
+
+    }
+
+
+
+    &_reviews{
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    &_count{
+
+        color: clr.$black;
+
+        font-size: 26px;
+        font-weight: fntw.$medium;
+
+    }
+
+
+    &_video{
+
+        position: absolute;
+        left: 62%;
+        top: 61%;
+    }
+
+    &_playVideo{
+        text-align: center;
+
+        color: clr.$black;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$medium;
+    }
+
+
+    &_beets{
+        position: relative;
+    }
+
+    &_label{
+        position: absolute;
+        left: -11%;
+        top: -14%;
+    }
+
+    &_headphones{
+        
+        position: relative;
+
+        background-color: #ECFEF4;
+
+        border-radius: 136px;
+
+        padding: 60px 6px;
+
+        &::before{
+            content: url('../../../assets/Hero/Star.svg');
+
+            position: absolute;
+
+            left: -10%;
+            top: -21%;
+        }
+
+          &::after{
+            content: url('../../../assets/Hero/Star.svg');
+
+            position: absolute;
+
+            left: 101%;
+            top: 107%;
+        }
+
+
+    }
+
+    &_price{
+        text-align: center;
+
+        font-size: 31px;
+        font-weight: fntw.$semibold;
+    }
+
+}

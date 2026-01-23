@@ -1,5 +1,11 @@
+import Hero from "./Hero/Hero";
+
 const Main = () => {
-    return ( <></> );
+    return ( 
+    <>
+    <Hero/>
+    </> 
+);
 }
  
 export default Main;

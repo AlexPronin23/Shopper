@@ -1,0 +1,99 @@
+@use './../../../styles/vars.scss' as clr;
+@use './../../../styles/vars.scss' as fntw;
+
+.features {
+    padding: 73px 44px 47px 90px;
+    background-color: clr.$second-color; // фиолетовый фон
+
+    &_wrapper {
+        display: flex;
+      justify-content: space-between;
+    }
+
+    // ==== ЛЕВАЯ ЧАСТЬ ====
+    &_title {
+        color: transparent;
+        -webkit-text-stroke: 1px white;
+        font-size: 60px;
+        font-weight: fntw.$semibold;
+       
+
+        width: 100%; // если нужно центрировать относительно контейнера
+    }
+
+    &_earphones {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    &_airpods {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+
+        .features_airpod {
+            max-width: 189px;
+            max-height: 331px;
+            object-fit: contain;
+
+            &:nth-child(2) {
+                transform: translateY(-45px);
+            }
+        }
+    }
+
+    &_price {
+        color: clr.$white;
+        font-size: 31px;
+        font-weight: 400;
+        text-align: center;
+        white-space: nowrap;
+
+        span {
+            font-weight: bold;
+        }
+    }
+
+    // ==== ПРАВАЯ ЧАСТЬ ====
+    &_secondtitle {
+        color: clr.$white;
+        font-size: 36px;
+        font-weight: fntw.$semibold;
+        margin: 0 0 15px 0;
+    }
+
+    &_descr {
+        color: clr.$white;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$medium;
+
+        margin-bottom: 35px;
+    }
+
+    &_action {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+
+    &_btn {
+        background-color:clr.$main-color; // ярко-зелёный
+        color: clr.$white;
+
+        padding: 22px 71px;
+        border-radius: 10px;
+        font-size: fntw.$main-size;
+        font-weight: fntw.$semibold;
+        cursor: pointer;
+    }
+
+    &_link {
+        color: clr.$white;
+        text-decoration: none;
+        font-size: fntw.$main-size;
+        font-weight: fntw.$semibold;
+    }
+}

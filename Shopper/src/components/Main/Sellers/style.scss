@@ -1,0 +1,190 @@
+@use '../../../styles/vars.scss' as clr;
+@use '../../../styles/vars.scss' as fntw;
+.sellers{
+    padding: 130px 85px;
+
+
+    &_title{
+        text-align: center;
+
+        color: clr.$black;
+
+        font-size: fntw.$title-size;
+        font-weight: fntw.$semibold;
+
+        margin-bottom: 55px ;
+    }
+    
+    &_tabs{
+        text-align: center;
+
+        margin-bottom: 120px;
+    }
+
+    &_tab{
+
+        color: clr.$black;
+
+        font-size: 26px;
+        font-weight: fntw.$semibold;
+
+        margin-right: 54px ;
+
+        &:last-of-type{
+            margin-right: 0px;
+        }
+
+    }
+
+    &_tab.active{
+
+        background-color: clr.$main-color;
+        color: clr.$white;
+
+        border-radius:100px;
+
+        padding: 30px 25px;
+
+    }
+
+    // Card
+
+
+    &_card{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 93px ;
+
+        position: relative;
+    }
+ 
+
+    &_column{
+        max-width: 350px;
+        background-color: #ECFEF4;
+
+        border-radius: 15px;
+        text-align: center;
+
+        padding: 30px 18px 50px ;
+
+        position: relative;
+
+        margin-bottom: 29px ;
+
+        &.blue{
+             background-color: #C9F2FF;
+        }
+
+        &.purple {
+            background-color: #E5D5FF;
+        }
+    }
+
+       &_discount{
+        position: absolute;
+
+       
+        color: clr.$white;
+
+        padding: 28px 11px;
+
+        border-radius: 50%;
+
+        width:100px ;
+        height: 100px;
+
+        left: 220px;
+        top: 10px;
+
+
+        &.green{
+             background-color: clr.$main-color;
+        }
+
+        &.purple{
+            background-color: #845EC2;
+        }
+
+    }
+
+    &_img{
+        margin-bottom: 30px;
+
+        width:200px ;
+    }
+
+    &_info{
+
+        background-color: clr.$white;
+        // max-width: 300px;
+        padding: 30px 40px ;
+
+        border-radius: 15px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;   
+    }
+
+    &_name{
+
+        color: clr.$black;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$medium;
+
+        white-space: nowrap;
+
+        margin-bottom: 11px;
+    }
+
+    &_reviews{
+        display: flex;
+        align-items: center;
+        gap: 13px;
+
+        margin-bottom: 14px;
+    }
+
+    &_review{
+        color: #888888;
+
+        font-size: 11px;
+        font-weight: fntw.$medium;
+    }
+
+    &_price{
+
+        color: clr.$black;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$semibold;
+    }
+
+    &_add{
+
+         width: 100%;
+
+         background-color: clr.$main-color;
+         color: clr.$white;
+
+         font-size: fntw.$main-size;
+         font-weight: fntw.$semibold;
+
+        padding: 22px 120px;
+        border-radius: 10px;
+
+        white-space: nowrap;
+
+
+    }
+
+    &_right{
+       position: absolute;
+       left: 94%;
+       transform: translateY(-350px);
+    }
+
+}

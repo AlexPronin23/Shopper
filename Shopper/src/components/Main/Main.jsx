@@ -1,6 +1,7 @@
 import Features from "./Features/Features";
 import Hero from "./Hero/Hero";
 import Sellers from "./Sellers/Sellers";
+import Trending from "./Trending/Trending";
 
 const Main = () => {
     return ( 
@@ -8,6 +9,7 @@ const Main = () => {
     <Hero/>
     <Features/>
     <Sellers/>
+    <Trending/>
     </> 
 );
 }

@@ -8,4 +8,10 @@ body{
     max-width: 1470px;
     margin: 0 auto;
     padding: 0 15px;
+
+    &-sm{
+        max-width: 1110px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
 }

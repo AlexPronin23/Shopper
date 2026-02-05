@@ -1,0 +1,142 @@
+@use '../../styles/vars.scss' as clr;
+@use '../../styles/vars.scss' as fntw;
+.footer{
+    padding: 130px 185px;
+
+    &_header{
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 40px;
+
+        position: relative;
+
+        &::after{
+            content: '';
+            position: absolute;
+
+            width: 100%;
+            height: 1px;
+
+            left: 0px;
+            top: 100px;
+
+            background-color: #979797;
+        }
+    }
+
+    &_ready{
+
+        color: clr.$black;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$medium;
+
+    }
+
+    &_get{
+
+       color: clr.$white;
+       background-color: clr.$main-color;
+
+       font-size: 17px;
+       font-weight: fntw.$semibold;
+
+       padding: 14px 41px;
+
+
+    }
+
+    &_wrapper{
+
+        display: flex;
+        justify-content: space-between;
+
+        margin-top: 100px ;
+        margin-bottom: 70px ;
+
+    }
+
+    &_title{
+
+        color: clr.$black;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$medium;
+
+        margin-bottom: 30px ;
+
+    }
+
+    &_form{
+        display: flex;
+       align-items: flex-end;
+    }
+
+    &_input{
+        border-bottom: 1px gray solid ;
+        padding-bottom: 20px ;
+
+        width: 320px;
+
+        outline: none;
+    }
+
+    &_btn{
+        background-color: clr.$main-color;
+        color: clr.$white;
+
+        padding: 21px 22px;
+
+        border-top-left-radius: 10px ;
+        border-top-right-radius: 10px;
+    }
+
+    &_items{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 30px 100px;
+    }
+
+    &_link{
+
+        color: clr.$black;
+        
+        font-size: 16px;
+        font-weight: fntw.$medium;
+
+        &.active{
+            color: clr.$main-color;
+        }
+    }
+
+    &_bottom{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &_policy{
+        display: flex;
+        gap:  40px;
+    }
+
+    &_conditions{
+        color: clr.$black;
+
+        font-size: 16px;
+        font-weight: fntw.$medium;    
+    }
+
+    &_privacy{
+         color: clr.$black;
+
+        font-size: 16px;
+        font-weight: fntw.$medium;
+    }
+
+    &_social{
+        display: flex;
+        gap: 40px;
+    }
+}

@@ -1,0 +1,158 @@
+@use '../../../styles/vars.scss' as clr;
+@use '../../../styles/vars.scss' as fntw;
+
+.launches{
+    padding: 130px 0px 130px;
+    
+
+    &_title{
+
+        color: clr.$black;
+
+        font-size: fntw.$title-size;
+        font-weight: fntw.$semibold;
+
+        text-align: center;
+        margin-bottom: 120px;
+
+    }
+
+    &_content{
+        background-color: clr.$second-color;
+        padding: 61px;
+
+        display: flex;
+        // align-items: center;
+        justify-content: center;
+        
+
+    }
+
+    &_img{
+        margin-right: 80px;
+    }
+
+    &_picture{
+        margin-right: 50px;
+        &:last-of-type{
+
+            margin-right: 0px;
+        }
+    }
+
+    &_picture:nth-child(1){
+        transform: translateY(-45px);
+    }
+
+    &_model{
+
+        color: clr.$white;
+
+        font-size: 60px;
+        font-weight: fntw.$semibold;
+
+        margin-bottom: 30px;
+
+    }
+
+    &_descr{
+
+        color: clr.$white;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$medium;
+
+        margin-bottom: 25px;
+
+    }
+
+    &_price{
+
+        color: clr.$white;
+
+        font-size: 31px;
+        font-weight: 400;
+
+        margin-bottom: 50px ;
+
+        span{
+            font-weight: fntw.$semibold;
+        }
+
+    }
+
+    &_colors{
+        display: flex;
+
+        gap: 31px ;
+
+        margin-bottom: 50px;
+
+    }
+
+    &_black{
+        width: 43px;
+        height: 43px;
+
+        background-color: clr.$black;
+
+        border-radius: 50%;
+
+        &.active{
+            outline: 1px red solid;
+        }
+    }
+
+    &_yellow{
+        width: 43px;
+        height: 43px;
+
+        background-color: #FFF500;
+
+        border-radius: 50%;
+
+    }
+
+    &_blue{
+        width: 43px;
+        height: 43px;
+
+        background-color: #4484FF;
+
+        border-radius: 50%;
+    }
+
+
+    &_buttons{
+        display: flex;
+        align-items: center;
+
+        gap: 77px ;
+    }
+
+    &_add{
+
+        color: clr.$white;
+        background-color: clr.$main-color;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$semibold;
+
+        padding: 22px 90px ;
+        border-radius: 10px;
+    }
+
+    &_explore{
+
+        color: clr.$white;
+
+        font-size: fntw.$main-size;
+        font-weight: fntw.$semibold;
+        
+    }
+
+    &_previous{
+        margin-right: 16px;
+    }
+
+}

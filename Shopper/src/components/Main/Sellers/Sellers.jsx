@@ -5,8 +5,12 @@ import WirelessEarsphones1 from '../../../assets/Sellers/WirelessEarsphones1.png
 import WirelessEarsphones2 from '../../../assets/Sellers/WirelessEarsphones2.png';
 import Stars from '../../../assets/Sellers/Stars.svg'
 import RightArrow from '../../../assets/Sellers/RightArrow.svg'
+import { useState } from 'react';
 
 const Sellers = () => {
+
+    const[tabActive,setTabActive] = useState('') // State для табов
+
     return ( 
         <div className="sellers">
             <div className="container">
@@ -14,8 +18,16 @@ const Sellers = () => {
             <h1 className="sellers_title">Top Sellers</h1>
 
             <div className="sellers_tabs">
-                <button className="sellers_tab active">Top picks</button>
-                <button className="sellers_tab">Watches</button>
+                <button onClick={(e) => {
+                    e.preventDefault()
+                    setTabActive('Top picks')
+                }} className={`sellers_tab ${tabActive === 'Top picks' ? 'active' : ''}`}>Top picks</button>
+
+                <button onClick={(e) => {
+                    e.preventDefault()
+                    setTabActive('Watches')
+                }} className={`sellers_tab ${tabActive === 'Watches' ? 'active' : ''}`}>Watches</button>
+                
             </div>
 
             <div className="sellers_card">

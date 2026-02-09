@@ -70,21 +70,23 @@
 
 
 
+// Add button
 
     &_button-add{
 
         position: relative;
 
-        // margin-right: 23px;
-
         padding: 19px 42px;
 
         border: 1px clr.$main-color solid  ;
-
         border-radius: 30px;
 
         color: clr.$black;
+
         font-weight: fntw.$medium;
+        width: 250px;
+
+        transition: background-color .5s ease-out, color .5s ease-in-out;
 
         // text-align: center;
 
@@ -101,10 +103,25 @@
         width: 24px;
         height: 24px;
 
-        left: 15px;
+        left: 25px;
         top: 16px;
 
     }
+
+    &_button-add:hover{
+
+        background-color: clr.$main-color;
+        color: clr.$white ;
+    }
+
+      &_button-add:hover::before{
+        background-image: url('../../assets/Header/White-bag.svg');
+        background-repeat: no-repeat;
+    }
+// 
+
+
+// Registration button
 
     &_button-reg{
 
@@ -113,11 +130,15 @@
         padding: 18px 36px;
 
         background-color: clr.$main-color;
+        color: clr.$white;
+
         border-radius: 30px ;
 
-        color: clr.$white;
-        font-weight: fntw.$medium;
 
+        font-weight: fntw.$medium;
+        width: 250px;
+
+        transition: background-color .5s ease-out, color .5s ease-in-out, border .5s ease-in;
     }
 
     &_button-reg::before{
@@ -130,10 +151,26 @@
         width: 24px;
         height: 24px;
 
-        left: 8px;
+        left: 23px;
         top: 15px;
 
     }
+
+    &_button-reg:hover{
+        
+        background-color: transparent;
+        color: clr.$black;
+
+        border: 1px clr.$main-color solid;
+    }
+
+    &_button-reg:hover::before{
+        background-image: url('../../assets/Header/Green-Profile.svg');
+    }
+
+// 
+
+// Nav
 
     &_nav{
       padding: 28px 29px;
@@ -163,7 +200,18 @@
         font-size: 20px;
         font-weight: fntw.$semibold;
 
+        transition: color .5s ease-out;
+
     }
+
+    &_nav-link:hover{
+        color: clr.$black;
+    }
+
+    &_nav-link.active{
+        color: clr.$black;
+    }
+// 
 }
 
 // .header имеет padding: 63px 40px → создает отступы 40px слева и справа

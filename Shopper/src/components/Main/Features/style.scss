@@ -88,6 +88,12 @@
         font-size: fntw.$main-size;
         font-weight: fntw.$semibold;
         cursor: pointer;
+
+        transition: opacity .5s ease-out;
+    }
+
+    &_btn:hover{
+        opacity: .5;
     }
 
     &_link {
@@ -95,5 +101,11 @@
         text-decoration: none;
         font-size: fntw.$main-size;
         font-weight: fntw.$semibold;
+
+        transition: color .5s ease-out;
+    }
+
+    &_link:hover{
+        color: clr.$main-color;
     }
 }

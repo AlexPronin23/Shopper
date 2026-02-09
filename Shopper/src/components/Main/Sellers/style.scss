@@ -30,10 +30,21 @@
 
         margin-right: 54px ;
 
+        transition: background-color .5s ease-in, color .5s ease-out, border-radius .5s  ease-in-out;
+
         &:last-of-type{
             margin-right: 0px;
         }
 
+    }
+
+    &_tab:hover{
+         background-color: clr.$main-color;
+        color: clr.$white;
+
+        border-radius:100px;
+
+        padding: 30px 25px;
     }
 
     &_tab.active{
@@ -178,7 +189,13 @@
 
         white-space: nowrap;
 
+        transition: opacity .5s ease-out;
 
+
+    }
+
+    &_add:hover{
+        opacity: .5;
     }
 
     &_right{

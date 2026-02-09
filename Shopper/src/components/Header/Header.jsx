@@ -1,9 +1,13 @@
 import './style.scss'
 import headerLogo from '../../assets/Header/Shopper.svg'
+import { useState } from 'react'
 // import searchIcon from '../../assets/Header/search-Filled.svg'
 const Header = () => {
-    return ( 
 
+    const[active,setActive] = useState('')  // Делаем state для наших ссылок в nav
+
+
+    return ( 
         <header className="header">
             <div className="container">
                 <div className="header_wrapper">
@@ -15,9 +19,6 @@ const Header = () => {
                     </a>
 
                   </div>
-
-                 
-                       
 
                   <div className="header_top">
 
@@ -43,16 +44,37 @@ const Header = () => {
             
                     <ul className="header_nav-items">
                         <li className="header_nav-item">
-                            <a href="" className="header_nav-link">Features</a>
+
+                            <a onClick={(e) => {
+                                e.preventDefault()
+                                setActive('Features')}} href="" className={`header_nav-link ${active === 'Features' ? 'active' : ''}`}
+                                >Features</a>
                         </li>
+
                         <li className="header_nav-item">
-                            <a href="" className="header_nav-link">Products</a>
+
+                             <a onClick={(e) => {
+                                e.preventDefault()
+                                setActive('Products')}} href="" className={`header_nav-link ${active === 'Products' ? 'active' : ''}`}
+                                >Products</a>
                         </li>
+
                         <li className="header_nav-item">
-                            <a href="" className="header_nav-link">Blog</a>
+
+                            <a onClick={(e) => {
+                                e.preventDefault()
+                                setActive('Blog')}} href="" className={`header_nav-link ${active === 'Blog' ? 'active' : ''}`}
+                                >Blog</a>
+
                         </li>
+
                         <li className="header_nav-item">
-                            <a href="" className="header_nav-link">About</a>
+
+                             <a onClick={(e) => {
+                                e.preventDefault()
+                                setActive('About')}} href="" className={`header_nav-link ${active === 'About' ? 'active' : ''}`}
+                                >About</a>
+
                         </li>
                     </ul>
                  

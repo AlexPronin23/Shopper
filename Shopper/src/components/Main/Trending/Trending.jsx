@@ -6,8 +6,12 @@ import EarsPhones2 from './../../../assets/Trending/EarsPhones2.png'
 import EarsPhones3 from './../../../assets/Trending/EarsPhones3.png'
 import Stars from '../../../assets/Sellers/Stars.svg'
 import RightArrow from '../../../assets/Sellers/RightArrow.svg'
+import { useState } from 'react'
 
 const Trending = () => {
+    
+    const [tabActive, setTabActive] = useState('') // State для табов
+    
     return ( 
            <div className="trending">
                     <div className="container">
@@ -15,9 +19,23 @@ const Trending = () => {
                     <h1 className="trending_title">Trending Earphones</h1>
         
                     <div className="trending_tabs">
-                        <button className="trending_tab active">Earbuds</button>
-                        <button className="trending_tab">Wireless</button>
-                        <button className="trending_tab">Wired</button>
+
+                        <button onClick={(e) => {
+                            e.preventDefault()
+                            setTabActive('Earbuds')
+                        }} className={`trending_tab ${tabActive === 'Earbuds' ? 'active' : ''}`}>Earbuds</button>
+
+                        <button onClick={(e) => {
+                            e.preventDefault()
+                            setTabActive('Wireless')
+                        }} className={`trending_tab ${tabActive === 'Wireless' ? 'active' : ''}`}>Wireless</button>
+
+                          <button onClick={(e) => {
+                            e.preventDefault()
+                            setTabActive('Wired')
+                        }} className={`trending_tab ${tabActive === 'Wired' ? 'active' : ''}`}>Wired</button>
+
+
                     </div>
         
                     <div className="trending_card">
@@ -99,8 +117,6 @@ const Trending = () => {
                         </div>
                             <button className="trending_add">Add to cart</button>
                          </div>
-                        
-                        
                         
                     </div>
         

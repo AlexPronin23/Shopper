@@ -140,6 +140,12 @@
 
         padding: 22px 90px ;
         border-radius: 10px;
+
+        transition: opacity .5s ease-out;
+    }
+
+    &_add:hover{
+        opacity: .5;
     }
 
     &_explore{
@@ -148,11 +154,18 @@
 
         font-size: fntw.$main-size;
         font-weight: fntw.$semibold;
+
+        transition: color .5s ease-out;
         
+    }
+
+    &_explore:hover{
+        color: clr.$main-color;
     }
 
     &_previous{
         margin-right: 16px;
     }
+
 
 }

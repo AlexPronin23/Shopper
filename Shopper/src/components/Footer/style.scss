@@ -42,9 +42,16 @@
        font-size: 17px;
        font-weight: fntw.$semibold;
 
+       border-radius: 8px;
+
        padding: 14px 41px;
 
+      transition: opacity .5s ease-out;
 
+    }
+
+    &_get:hover{
+        opacity: .5;
     }
 
     &_wrapper{
